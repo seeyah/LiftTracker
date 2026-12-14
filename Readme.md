@@ -13,3 +13,12 @@ A personal workout tracking application.
 ## Technologies
 
 HTML, CSS and JavaScript.
+
+## Development Roadmap
+
+- Workout logging
+- Exercise library
+- Strength progression charts
+- Muscle group analytics
+- Personal records
+- Workout history and export
